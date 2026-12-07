@@ -1,0 +1,25 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Swati Wadhwa | Roll No: 2610991030
+Chitkara University
+
+Practical 5
+Title: Process Management using fork(), exec() and wait() System Calls
+
+Aim:
+To write programs that create and manage processes using the system calls fork(), exec() and wait(), and to study the parent-child relationship and the process life-cycle in Linux.
+
+Details:
+Theory:
+fork() creates a child process (returns 0 in child, child PID in parent, -1 on failure).
+exec() family replaces the current process image with a new program.
+wait() makes the parent wait for the child to terminate and collects its status.
+exit() terminates the calling process.
+
+Files:
+Practical_5.c        - fork() program
+Practical_5_wait.c   - wait() program
+Practical_5_exec.c   - exec() program (execl)
+Practical_5_zombie.c - zombie process demonstration
+Practical_5.sh       - compile and run commands
+
+Screenshots and output are in the PDF in the root folder (pages 21-24).

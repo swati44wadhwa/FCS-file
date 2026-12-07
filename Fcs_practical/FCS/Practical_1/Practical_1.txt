@@ -1,0 +1,24 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Swati Wadhwa | Roll No: 2610991030
+Chitkara University
+
+Practical 1
+Title: Installation and Customisation of Linux, GCC Compiler, Time Stamping and Makefile
+
+Aim:
+To install and configure Linux (Ubuntu), customise the working environment, understand the GCC compiler, compile and execute a C program, study file time stamps and automate the build using a makefile.
+
+Details:
+1. Ubuntu Linux installed on Oracle VirtualBox (4 GB RAM, 2 CPUs, 25 GB disk).
+2. Verified with: cat /etc/os-release, lsb_release -a, uname -a
+3. Customised with aliases in ~/.bashrc: lt = 'ls -lht', c = 'clear'
+4. GCC: gcc --version, gcc -v; installed via sudo apt install build-essential
+5. Compiled hello.c: gcc hello.c, gcc hello.c -o hello, gcc -Wall hello.c -o hello
+6. Time stamps (atime, mtime, ctime): stat, touch -a -t, touch -m -t
+7. Makefile automation for the project in makefile_project/ (main.c, calc.c, calc.h): make, make clean
+
+Files:
+Practical_1.sh  - all commands used
+Practical_1.c   - hello.c program
+makefile_project/ - Makefile project (main.c, calc.c, calc.h, Makefile)
+Screenshots and output are in the PDF in the root folder (pages 2-8).

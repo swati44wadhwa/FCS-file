@@ -1,0 +1,19 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Swati Wadhwa | Roll No: 2610991030
+Chitkara University
+
+Practical 12
+Title: Virtualization: Creating and Using a Virtual Machine
+
+Aim:
+To understand the concept of virtualization by creating and using a virtual machine in a virtualization environment.
+
+Details:
+1. Virtualization and the hypervisor (Type 1 bare-metal: ESXi, Hyper-V, KVM, Xen; Type 2 hosted: VirtualBox, VMware Workstation).
+2. Creating a VM in Oracle VirtualBox: New, name, ISO, Linux/Ubuntu 64-bit, 4096 MB RAM, 2 CPUs, 25 GB VDI disk, install Ubuntu.
+3. Verification inside the guest: lscpu, nproc, free -h, df -h
+4. VM management: start/pause/save state, snapshot, clone, settings, export/import (.ova), remove.
+
+Files:
+Practical_12.sh - commands used
+Screenshots and output are in the PDF in the root folder (pages 48-49).

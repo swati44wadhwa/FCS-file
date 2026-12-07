@@ -1,0 +1,19 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Swati Wadhwa | Roll No: 2610991030
+Chitkara University
+
+Practical 9
+Title: Creating and Managing a GitHub Repository and Synchronising Local and Remote Repositories
+
+Aim:
+To create and manage a GitHub repository and to synchronise local and remote repositories using basic Git commands.
+
+Details:
+1. Create a repository on GitHub (New repository, name, Public/Private, Create repository).
+2. Connect local to remote: git remote add origin URL, git remote -v, git push -u origin main
+3. Synchronise: git clone, git pull, git push
+In the practical a bare repository on the same computer was used as the remote; for GitHub only the URL changes.
+
+Files:
+Practical_9.sh - all commands used
+Screenshots and output are in the PDF in the root folder (pages 39-41).

@@ -1,0 +1,19 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Swati Wadhwa | Roll No: 2610991030
+Chitkara University
+
+Practical 3
+Title: Directory-oriented Commands: cd, pwd, mkdir and rmdir
+
+Aim:
+To execute directory-oriented commands cd, pwd, mkdir and rmdir along with their options.
+
+Details:
+1. pwd (-P physical path, -L logical path)
+2. mkdir: mkdir name, -v (verbose), -p (nested), -m 700 (permissions)
+3. cd: relative path, absolute path, cd ../..
+4. rmdir: removes only empty directories; -v, -p
+
+Files:
+Practical_3.sh - all commands used
+Screenshots and output are in the PDF in the root folder (pages 14-16).

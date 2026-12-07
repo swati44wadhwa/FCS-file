@@ -1,0 +1,20 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Swati Wadhwa | Roll No: 2610991030
+Chitkara University
+
+Practical 4
+Title: Basic and User Status Commands (su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear)
+
+Aim:
+To execute the basic and user status commands of Linux with their options.
+
+Details:
+1. User and identity: whoami, id, who (-b, -H), su, sudo
+2. System information: uname (-a, -r, -m), hostname (-I), uptime (-p), free -h, tty
+3. Date and calendar: date, date "+%d-%m-%Y %H:%M:%S", cal, cal -y
+4. Help and history: man, help, history
+5. reboot (options shown with --help, not executed) and clear
+
+Files:
+Practical_4.sh - all commands used
+Screenshots and output are in the PDF in the root folder (pages 17-20).

@@ -1,0 +1,26 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Swati Wadhwa | Roll No: 2610991030
+Chitkara University
+
+Practical 10
+Title: Cloud Computing Concepts: Service Models (IaaS, PaaS, SaaS) and Deployment Models
+
+Aim:
+To understand the basic concepts of cloud computing, including the cloud service models (IaaS, PaaS, SaaS) and the deployment models, through hands-on activities.
+
+Details:
+Cloud computing: on-demand delivery of computing resources over the Internet on a pay-as-you-go basis.
+Characteristics: on-demand self-service, broad network access, resource pooling, rapid elasticity, measured service.
+
+Service models:
+IaaS - Infrastructure as a Service (Amazon EC2, Azure Virtual Machines, Google Compute Engine)
+PaaS - Platform as a Service (AWS Elastic Beanstalk, Google App Engine, Heroku)
+SaaS - Software as a Service (Gmail, Google Docs, Microsoft 365, Zoom)
+
+Deployment models: Public, Private, Hybrid, Community cloud.
+
+Hands-on activities: SaaS (Google Docs/Drive), PaaS (deploying a web application), IaaS (launching a virtual machine, see Practical 11).
+
+Files:
+Practical_10.sh - steps for the IaaS, PaaS and SaaS parts and the commands run on the IaaS VM
+Diagrams, activity details and the commands screenshot are in the PDF in the root folder (pages 42-44).

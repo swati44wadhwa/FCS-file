@@ -1,0 +1,19 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Swati Wadhwa | Roll No: 2610991030
+Chitkara University
+
+Practical 2
+Title: Basic Linux Commands: Navigation, File Manipulation and Viewing (ls, cd, cp, mv, rm, cat, less, whereis, whatis)
+
+Aim:
+To study the basic commands of Linux for navigation (ls, cd), file manipulation (cp, mv, rm) and viewing (cat, less), and the commands whereis, whatis and their options.
+
+Details:
+1. Navigation: ls (-l, -a, -lh, -R, -lt), cd (directory, .., ~, -), pwd
+2. File manipulation: cp (-v, -r), mv (-v), rm (-i, -v, -r)
+3. Viewing: cat (-n), less, head -n, tail -n
+4. Locating: whereis (-b, -m), whatis, which
+
+Files:
+Practical_2.sh - all commands used
+Screenshots and output are in the PDF in the root folder (pages 9-13).

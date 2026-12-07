@@ -1,0 +1,19 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Swati Wadhwa | Roll No: 2610991030
+Chitkara University
+
+Practical 8
+Title: Basic Linux Command-Line Operations: File Management, Navigation, Viewing and Help
+
+Aim:
+To learn and execute basic Linux command-line operations for file management, directory navigation, file viewing and obtaining command help through the terminal.
+
+Details:
+1. Navigation: pwd, ls, cd (absolute and relative paths; . .. ~)
+2. File management: touch, cp, mv, rm, find, file
+3. Viewing: cat, head, tail, wc, sort, grep -n
+4. Help: man, --help, help, whatis, type, which
+
+Files:
+Practical_8.sh - all commands used
+Screenshots and output are in the PDF in the root folder (pages 35-38).

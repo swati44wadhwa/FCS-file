@@ -1,0 +1,22 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Swati Wadhwa | Roll No: 2610991030
+Chitkara University
+
+Practical 6
+Title: Linux Memory Management Commands and Memory Allocation System Calls (malloc, sbrk)
+
+Aim:
+To implement Linux memory management commands (overview, free, vmstat), study the memory allocation system calls (malloc, sbrk) and analyse how memory is allocated and utilised by running processes.
+
+Details:
+1. Virtual memory layout: text, data, heap, memory-mapped area, stack
+2. Commands: free -h, free -m, vmstat, vmstat 1 4, vmstat -s, cat /proc/meminfo, ps -o pid,vsz,rss
+3. sbrk()/malloc() demo: program break before and after allocation
+4. Memory allocation vs utilisation: VmSize grows after malloc(), VmRSS grows only when pages are written (demand paging)
+
+Files:
+Practical_6.c           - sbrk() and malloc() demo
+Practical_6_mem_usage.c - allocation vs utilisation demo (reads /proc/self/status)
+Practical_6.sh          - commands used
+
+Screenshots and output are in the PDF in the root folder (pages 25-29).

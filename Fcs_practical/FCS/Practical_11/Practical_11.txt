@@ -1,0 +1,19 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Swati Wadhwa | Roll No: 2610991030
+Chitkara University
+
+Practical 11
+Title: Creating and Configuring a Cloud-based Virtual Machine and Performing Basic Linux Operations
+
+Aim:
+To create and configure a cloud-based virtual machine and perform basic Linux operations on the virtual machine.
+
+Details:
+1. Launch an Ubuntu Server 24.04 LTS instance on Amazon EC2 (t2.micro / t3.micro), create a key pair (.pem), allow SSH (port 22) in the security group.
+2. Connect: chmod 400 swati-key.pem; ssh -i swati-key.pem ubuntu@<public-ip-address>
+3. Basic operations: system info, apt update/install (tree), mkdir, echo, cat, cp, ls -l, tree, process monitoring.
+4. Stop or terminate the instance from the console to avoid charges.
+
+Files:
+Practical_11.sh - commands used
+Screenshots and output are in the PDF in the root folder (pages 45-47).

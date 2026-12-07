@@ -1,0 +1,20 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Swati Wadhwa | Roll No: 2610991030
+Chitkara University
+
+Practical 13
+Title: Analysing System Performance using top, htop, vmstat, iostat and free
+
+Aim:
+To analyse computer system performance by monitoring CPU utilisation, memory usage, disk activity and running processes using top, htop, vmstat, iostat and free.
+
+Details:
+1. top (batch mode) with a busy process started using 'yes'
+2. htop - interactive process viewer (install: sudo apt install htop)
+3. vmstat 1 5 - processes, memory, swap, I/O, system and CPU
+4. iostat (sysstat package) - disk activity while a 300 MB file is written with dd
+5. free -h - memory usage
+
+Files:
+Practical_13.sh - all commands used
+Screenshots and output are in the PDF in the root folder (pages 50-53).

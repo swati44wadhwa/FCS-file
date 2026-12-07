@@ -1,0 +1,17 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Swati Wadhwa | Roll No: 2610991030
+Chitkara University
+
+Practical 7
+Title: Version Control and Fundamental Git Operations
+
+Aim:
+To understand the basic concepts of version control and to perform fundamental Git operations such as repository creation, staging, committing and viewing the commit history.
+
+Details:
+Concepts: working directory, staging area (index), local repository, remote repository.
+Commands: git --version, git config, git init, git status (-s), git add, git commit (-m, -am), git diff, git log (--oneline), git show --stat HEAD
+
+Files:
+Practical_7.sh - all commands used
+Screenshots and output are in the PDF in the root folder (pages 30-34).
